@@ -1,0 +1,2 @@
+﻿employee_id,employee_name,department,expense_date,expense_category,amount,invoice_number,attachment_count,has_attachment,description,approver,approval_status,remark
+,张三,技术部,2026-06-01,交通费,150.0,FP20260021,1,True,,,,

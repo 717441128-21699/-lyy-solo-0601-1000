@@ -1,0 +1,8 @@
+﻿record_index,field,error_type,message,severity,suggestion,type
+1,amount,category_limit_exceeded,餐饮费金额850.0超过类别上限800.0,error,餐饮费单笔上限为800.0元，请核对,错误
+2,amount,category_limit_exceeded,招待费金额3500.0超过类别上限3000.0,error,招待费单笔上限为3000.0元，请核对,错误
+2,has_attachment,missing_attachment,招待费需要上传附件,error,招待费必须提供发票等凭证附件,错误
+3,amount,amount_exceed_limit,单笔金额12000.0超过上限10000.0,error,单笔报销金额不得超过10000.0元，请拆分或提交特殊审批,错误
+3,amount,category_limit_exceeded,差旅费金额12000.0超过类别上限5000.0,error,差旅费单笔上限为5000.0元，请核对,错误
+2,approval_status,special_approval_needed,该笔报销需要特殊审批（金额3500.0，类别招待费）,warning,请提交财务经理或总监进行特殊审批,警告
+3,approval_status,special_approval_needed,该笔报销需要特殊审批（金额12000.0，类别差旅费）,warning,请提交财务经理或总监进行特殊审批,警告
